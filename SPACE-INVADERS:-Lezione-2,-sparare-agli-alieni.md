@@ -13,4 +13,4 @@ Per poterle aggiungere al Canvas su cui si disegna, invece, si utilizzano questi
 }
 
 In questo modo, grazie al ciclo for del secondo comando, vengono aggiunti 10 sprite consecutivi degli alieni, uno dopo l'altro.
-Le variabili "Sx" e "n", in questo caso, rappresentano l'asse X su cui si spostano gli alieni e la navicella: 
+Le variabili "Sx" e "n", in questo caso, rappresentano l'asse X su cui si spostano gli alieni e la navicella; quest'ultima è fissa a un'altezza di 420 pixel, mentre gli alieni scenderanno con il diminuire della variabile "H".
