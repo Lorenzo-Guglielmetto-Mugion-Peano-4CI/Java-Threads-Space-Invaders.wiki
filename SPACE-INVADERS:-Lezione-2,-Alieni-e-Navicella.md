@@ -4,7 +4,7 @@ Il codice ha bisogno di due sprite diversi, uno per la navicella che si guiderà
 - ship = ImageIO.read(new File("Immagini/ship.png"));
 - alien = ImageIO.read(new File("Immagini/alien.png")).
 
-Per poterle aggiungere al Canvas su cui si disegna, invece, si utilizzano questi comando:
+Per poterle aggiungere al Canvas su cui si disegna, invece, si utilizzano questi comandi:
 
 - g.drawImage(ship, Sx, 420, 80, 70, null);
 
